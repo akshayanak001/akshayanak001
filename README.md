@@ -32,6 +32,7 @@ I build and deploy full-stack web applications, and I'm actively upskilling in *
 ## 📫 Connect
 
 - **Email:** akshayanak001@gmail.com
+- **Portfolio:** https://akshayanak001.github.io
 - **GitHub:** [@akshayanak001](https://github.com/akshayanak001)
 
 *Open to internships and entry-level opportunities in software, Salesforce, QA, and IT support roles.*
